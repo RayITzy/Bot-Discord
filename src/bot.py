@@ -75,9 +75,9 @@ async def help(ctx):
 
 # 7ds codes
 @bot.command()
-async def help(ctx):
+async def codes(ctx):
     message = (
-            "Comandos del juegos:\n"
+            "Códigos del juegos:\n"
             "WELCOMEORIGIN\n"
             "ORIGINX\n"
             "ORIGINDISCORD\n"
